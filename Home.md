@@ -525,11 +525,11 @@ public class Usage : MonoBehaviour
 *Use when working with multiple API keys or permissions.*
 
 ---
+  
+Sends a message specifying API key and model type.
 
 <details>
 <summary><b>SendRequest with API key and model</b></summary>
-  
-Sends a message specifying API key and model type.
 
 ```csharp
 using Mistral.AI;
